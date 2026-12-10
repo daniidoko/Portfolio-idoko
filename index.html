@@ -1259,7 +1259,7 @@
             alt="Daniel Idoko"
             width="34"
             height="34"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+            onerror="if (!this.dataset.triedPortrait) { this.dataset.triedPortrait = '1'; this.src = 'assets/daniel-portrait.jpg'; return; } this.style.display='none'; this.nextElementSibling.style.display='block';"
           />
           <span class="brand-avatar-fallback" style="display:none;" aria-hidden="true">DI</span>
         </span>
