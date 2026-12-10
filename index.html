@@ -609,7 +609,7 @@
       overflow: hidden;
       border: 1px solid var(--border);
       background: var(--surface-sunken);
-      aspect-ratio: 4 / 3;
+      aspect-ratio: 4 / 4.2;
       display: grid;
       place-items: center;
     }
@@ -618,7 +618,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center 20%;
+      object-position: center 62%;
     }
 
     .portrait-fallback {
@@ -1431,23 +1431,23 @@
           <div class="status-board">
             <div class="status-board-head">
               <span>Studio Status Board</span>
-              <span>Live Honesty Log</span>
+              <span>Honest Progress Log</span>
             </div>
             <div class="status-row">
-              <span class="status-key">Active build</span>
-              <span class="status-val">Learn2Earn Inventory</span>
+              <span class="status-key">Priority #1</span>
+              <span class="status-val">CampusFlow (Started Dec 10)</span>
             </div>
             <div class="status-row">
-              <span class="status-key">Next brief</span>
-              <span class="status-val">Mystery Island</span>
+              <span class="status-key">Python build</span>
+              <span class="status-val">Mystery Island (main.py)</span>
             </div>
             <div class="status-row">
-              <span class="status-key">Parked ideas</span>
-              <span class="status-val mono">10 queued</span>
+              <span class="status-key">UI/UX queue</span>
+              <span class="status-val">RiceHub · PayFlow · ScoutMate</span>
             </div>
             <div class="status-row">
-              <span class="status-key">Design rule</span>
-              <span class="status-val">Clarity before ornament</span>
+              <span class="status-key">Focus rule</span>
+              <span class="status-val">Depth over project count</span>
             </div>
           </div>
         </aside>
@@ -1458,254 +1458,285 @@
     <section id="work" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">01 · Selected Work &amp; Backlog</span>
-          <h2 class="section-title">Honest work in motion.</h2>
+          <span class="eyebrow">01 · Honest Project History</span>
+          <h2 class="section-title">Started builds vs. planned concepts.</h2>
           <p class="section-lead">
-            Every project is labeled by its real stage—whether actively being designed and built,
-            scoped as a UX brief, or parked intentionally in the backlog.
+            I keep unfinished ideas strictly separate from work I’ve actually started. You don’t need
+            15 half-built concepts—just 3–4 well-documented projects that prove problem-solving and
+            craft. Right now, finishing <strong>CampusFlow</strong> comes first.
           </p>
         </div>
 
         <div class="case-stack">
-          <!-- CASE STUDY 1: Learn2Earn Inventory -->
-          <article class="case-card" aria-labelledby="case-l2e-title">
+          <!-- STARTED PROJECT 1: CampusFlow -->
+          <article class="case-card" aria-labelledby="case-cf-title">
             <div>
               <div class="case-meta-row">
-                <span class="badge badge-progress">● In Progress</span>
-                <span class="case-domain">Product UI/UX · Mobile-First Web</span>
+                <span class="badge badge-progress">● Started · Dec 10, 2026</span>
+                <span class="case-domain">UI/UX Design · Current #1 Priority</span>
               </div>
-              <h3 id="case-l2e-title" class="case-title">Learn2Earn Inventory</h3>
+              <h3 id="case-cf-title" class="case-title">CampusFlow</h3>
               <p class="case-summary">
-                A dual-purpose inventory and learning tracker designed to make daily stock logging
-                fast on mobile while rewarding consistent record-keeping habits.
+                A student management dashboard project started today. The goal is to design a clear,
+                well-documented end-to-end UX case study and finish it completely before moving on to
+                another project.
               </p>
 
-              <div class="ux-tabs" role="tablist" aria-label="Learn2Earn Inventory UX details">
-                <button class="ux-tab" type="button" role="tab" aria-selected="true" aria-controls="l2e-overview" id="tab-l2e-overview">Overview</button>
-                <button class="ux-tab" type="button" role="tab" aria-selected="false" aria-controls="l2e-flow" id="tab-l2e-flow">UX Flow</button>
-                <button class="ux-tab" type="button" role="tab" aria-selected="false" aria-controls="l2e-spec" id="tab-l2e-spec">System Spec</button>
+              <div class="ux-tabs" role="tablist" aria-label="CampusFlow project details">
+                <button class="ux-tab" type="button" role="tab" aria-selected="true" aria-controls="cf-overview" id="tab-cf-overview">Overview</button>
+                <button class="ux-tab" type="button" role="tab" aria-selected="false" aria-controls="cf-work" id="tab-cf-work">Planned Work</button>
+                <button class="ux-tab" type="button" role="tab" aria-selected="false" aria-controls="cf-goal" id="tab-cf-goal">Case Study Goal</button>
               </div>
 
-              <div class="ux-panel" role="tabpanel" id="l2e-overview" aria-labelledby="tab-l2e-overview">
-                <strong>The Problem:</strong> Small operators abandon inventory tools when entry forms
-                take more than three taps or hide stock alerts behind nested menus.
+              <div class="ux-panel" role="tabpanel" id="cf-overview" aria-labelledby="tab-cf-overview">
+                <strong>Current Stage:</strong> Started December 10, 2026 — actively scoping user needs
+                and dashboard architecture for student schedules, coursework, and academic tracking.
                 <ul>
-                  <li>Single-screen quick adjusters (+1 / −1) with immediate visual confirmation.</li>
-                  <li>Clear distinction between available stock, low-stock warnings, and earned milestones.</li>
+                  <li>Focused on clarity, low cognitive load, and scannable status hierarchy.</li>
+                  <li>Not yet finished—tracked openly as active work in progress.</li>
                 </ul>
               </div>
 
-              <div class="ux-panel" role="tabpanel" id="l2e-flow" aria-labelledby="tab-l2e-flow" hidden>
-                <strong>UX Flow Architecture:</strong>
+              <div class="ux-panel" role="tabpanel" id="cf-work" aria-labelledby="tab-cf-work" hidden>
+                <strong>Planned Deliverables (6 Milestones):</strong>
                 <ul>
-                  <li><strong>1. Scan / Search:</strong> Instant filter bar pinned within thumb reach.</li>
-                  <li><strong>2. Log Delta:</strong> Optimistic UI update with undo snackbar for accidental taps.</li>
-                  <li><strong>3. Earn Feedback:</strong> Non-intrusive progress bar tying accuracy streaks to learning unlocks.</li>
+                  <li>User research, personas, user flows, and low-fidelity wireframes.</li>
+                  <li>Dashboard interface design and interactive click-through prototype.</li>
+                  <li>Full UX case study documentation and GitHub repository upload.</li>
                 </ul>
               </div>
 
-              <div class="ux-panel" role="tabpanel" id="l2e-spec" aria-labelledby="tab-l2e-spec" hidden>
-                <strong>Design &amp; Engineering Spec:</strong>
+              <div class="ux-panel" role="tabpanel" id="cf-goal" aria-labelledby="tab-cf-goal" hidden>
+                <strong>Why This Comes First:</strong>
                 <ul>
-                  <li>44px minimum touch targets across all quantity controls.</li>
-                  <li>High-contrast status tokens (In Stock, Reorder Soon, Empty) tested in light &amp; dark themes.</li>
-                  <li>Offline-friendly state resilience with clear sync indicators.</li>
+                  <li>Demonstrates research, interface decisions, and trade-offs—not just final screens.</li>
+                  <li>Must reach documented completion before starting RiceHub, PayFlow, or ScoutMate.</li>
                 </ul>
               </div>
             </div>
 
             <div class="case-visual">
-              <svg viewBox="0 0 400 280" width="100%" role="img" aria-label="Wireframe interface preview for Learn2Earn Inventory">
+              <svg viewBox="0 0 400 280" width="100%" role="img" aria-label="Wireframe dashboard concept for CampusFlow student management system">
                 <rect x="8" y="8" width="384" height="264" rx="14" fill="var(--surface)" stroke="var(--border-strong)"/>
-                <rect x="24" y="24" width="140" height="14" rx="4" fill="var(--ink)" fill-opacity="0.85"/>
-                <rect x="300" y="22" width="76" height="20" rx="10" fill="var(--accent-soft)" stroke="var(--accent)"/>
-                <text x="338" y="35" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="var(--accent)">STREAK 4D</text>
+                <!-- Sidebar -->
+                <rect x="20" y="20" width="84" height="240" rx="10" fill="var(--surface-sunken)" stroke="var(--border)"/>
+                <rect x="32" y="34" width="60" height="10" rx="3" fill="var(--ink)" fill-opacity="0.82"/>
+                <rect x="32" y="60" width="60" height="20" rx="6" fill="var(--accent-soft)" stroke="var(--accent)"/>
+                <text x="62" y="73" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8" font-weight="700" fill="var(--accent)">OVERVIEW</text>
+                <rect x="32" y="88" width="54" height="10" rx="3" fill="var(--ink-muted)" fill-opacity="0.35"/>
+                <rect x="32" y="106" width="48" height="10" rx="3" fill="var(--ink-muted)" fill-opacity="0.35"/>
+                <rect x="32" y="124" width="56" height="10" rx="3" fill="var(--ink-muted)" fill-opacity="0.35"/>
 
-                <!-- Search bar -->
-                <rect x="24" y="54" width="352" height="32" rx="8" fill="var(--surface-sunken)" stroke="var(--border)"/>
-                <text x="38" y="74" font-family="ui-monospace, monospace" font-size="10" fill="var(--ink-muted)">Search SKU or item name...</text>
+                <!-- Top bar -->
+                <rect x="118" y="22" width="144" height="14" rx="4" fill="var(--ink)" fill-opacity="0.85"/>
+                <rect x="304" y="20" width="76" height="20" rx="10" fill="var(--status-progress-bg)"/>
+                <text x="342" y="33" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8" font-weight="700" fill="var(--status-progress-fg)">WIREFRAME</text>
 
-                <!-- Row 1 -->
-                <rect x="24" y="102" width="352" height="46" rx="10" fill="var(--surface-sunken)" stroke="var(--border)"/>
-                <rect x="38" y="114" width="124" height="10" rx="3" fill="var(--ink)" fill-opacity="0.8"/>
-                <rect x="38" y="130" width="78" height="7" rx="3" fill="var(--ink-muted)" fill-opacity="0.5"/>
-                <rect x="274" y="113" width="26" height="24" rx="6" fill="var(--surface)" stroke="var(--border-strong)"/>
-                <text x="287" y="129" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="currentColor">−</text>
-                <text x="318" y="129" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="currentColor">24</text>
-                <rect x="336" y="113" width="26" height="24" rx="6" fill="var(--accent)"/>
-                <text x="349" y="129" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="var(--accent-ink)">+</text>
+                <!-- Metric cards -->
+                <rect x="118" y="50" width="82" height="54" rx="8" fill="var(--surface-sunken)" stroke="var(--border)"/>
+                <text x="128" y="67" font-family="ui-monospace, monospace" font-size="8" fill="var(--ink-muted)">COURSES</text>
+                <text x="128" y="90" font-family="ui-monospace, monospace" font-size="16" font-weight="700" fill="currentColor">06</text>
 
-                <!-- Row 2 -->
-                <rect x="24" y="158" width="352" height="46" rx="10" fill="var(--surface-sunken)" stroke="var(--border)"/>
-                <rect x="38" y="170" width="102" height="10" rx="3" fill="var(--ink)" fill-opacity="0.8"/>
-                <rect x="38" y="186" width="66" height="7" rx="3" fill="var(--status-brief-fg)" fill-opacity="0.8"/>
-                <rect x="274" y="169" width="26" height="24" rx="6" fill="var(--surface)" stroke="var(--border-strong)"/>
-                <text x="287" y="185" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="currentColor">−</text>
-                <text x="318" y="185" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="var(--status-brief-fg)">03</text>
-                <rect x="336" y="169" width="26" height="24" rx="6" fill="var(--accent)"/>
-                <text x="349" y="185" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="var(--accent-ink)">+</text>
+                <rect x="208" y="50" width="82" height="54" rx="8" fill="var(--surface-sunken)" stroke="var(--border)"/>
+                <text x="218" y="67" font-family="ui-monospace, monospace" font-size="8" fill="var(--ink-muted)">TASKS DUE</text>
+                <text x="218" y="90" font-family="ui-monospace, monospace" font-size="16" font-weight="700" fill="var(--accent)">03</text>
 
-                <!-- Progress bar -->
-                <rect x="24" y="220" width="352" height="34" rx="8" fill="var(--surface-sunken)" stroke="var(--border)"/>
-                <text x="38" y="236" font-family="ui-monospace, monospace" font-size="9" fill="var(--ink-muted)">DAILY CHECK-IN · 75%</text>
-                <rect x="38" y="242" width="324" height="5" rx="2.5" fill="var(--border)"/>
-                <rect x="38" y="242" width="240" height="5" rx="2.5" fill="var(--accent)"/>
+                <rect x="298" y="50" width="82" height="54" rx="8" fill="var(--surface-sunken)" stroke="var(--border)"/>
+                <text x="308" y="67" font-family="ui-monospace, monospace" font-size="8" fill="var(--ink-muted)">ATTENDANCE</text>
+                <text x="308" y="90" font-family="ui-monospace, monospace" font-size="16" font-weight="700" fill="currentColor">94%</text>
+
+                <!-- Student roster / schedule rows -->
+                <rect x="118" y="118" width="262" height="142" rx="10" fill="var(--surface-sunken)" stroke="var(--border)"/>
+                <text x="132" y="138" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="var(--ink-muted)">STUDENT SCHEDULE &amp; PROGRESS</text>
+                <rect x="132" y="150" width="234" height="26" rx="6" fill="var(--surface)" stroke="var(--border)"/>
+                <rect x="142" y="159" width="96" height="8" rx="3" fill="var(--ink)" fill-opacity="0.7"/>
+                <rect x="306" y="157" width="48" height="12" rx="6" fill="var(--accent-soft)"/>
+
+                <rect x="132" y="184" width="234" height="26" rx="6" fill="var(--surface)" stroke="var(--border)"/>
+                <rect x="142" y="193" width="118" height="8" rx="3" fill="var(--ink)" fill-opacity="0.7"/>
+                <rect x="306" y="191" width="48" height="12" rx="6" fill="var(--status-brief-bg)"/>
+
+                <rect x="132" y="218" width="234" height="26" rx="6" fill="var(--surface)" stroke="var(--border)"/>
+                <rect x="142" y="227" width="84" height="8" rx="3" fill="var(--ink)" fill-opacity="0.7"/>
+                <rect x="306" y="225" width="48" height="12" rx="6" fill="var(--surface-sunken)"/>
               </svg>
             </div>
           </article>
 
-          <!-- CASE STUDY 2: Mystery Island -->
+          <!-- STARTED PROJECT 2: Mystery Island: The Lost Lighthouse -->
           <article class="case-card" aria-labelledby="case-mi-title">
             <div>
               <div class="case-meta-row">
-                <span class="badge badge-brief">◆ UX Brief</span>
-                <span class="case-domain">Interactive Narrative · Spatial UI</span>
+                <span class="badge badge-progress">● Started · Nov 2026</span>
+                <span class="case-domain">Python Programming · Text Adventure</span>
               </div>
-              <h3 id="case-mi-title" class="case-title">Mystery Island</h3>
+              <h3 id="case-mi-title" class="case-title">Mystery Island: The Lost Lighthouse</h3>
               <p class="case-summary">
-                An exploratory interactive brief investigating progressive disclosure, map-based
-                navigation, and distraction-free onboarding for story-driven web experiences.
+                A beginner Python text-adventure game where players explore island locations, manage
+                limited energy, collect tools like a rope and lantern, and solve puzzles with branching
+                win/lose outcomes.
               </p>
 
-              <div class="ux-tabs" role="tablist" aria-label="Mystery Island UX details">
-                <button class="ux-tab" type="button" role="tab" aria-selected="true" aria-controls="mi-overview" id="tab-mi-overview">Brief Goal</button>
-                <button class="ux-tab" type="button" role="tab" aria-selected="false" aria-controls="mi-flow" id="tab-mi-flow">Navigation</button>
-                <button class="ux-tab" type="button" role="tab" aria-selected="false" aria-controls="mi-spec" id="tab-mi-spec">Constraints</button>
+              <div class="ux-tabs" role="tablist" aria-label="Mystery Island project details">
+                <button class="ux-tab" type="button" role="tab" aria-selected="true" aria-controls="mi-overview" id="tab-mi-overview">Overview</button>
+                <button class="ux-tab" type="button" role="tab" aria-selected="false" aria-controls="mi-features" id="tab-mi-features">Planned Features</button>
+                <button class="ux-tab" type="button" role="tab" aria-selected="false" aria-controls="mi-state" id="tab-mi-state">Build State</button>
               </div>
 
               <div class="ux-panel" role="tabpanel" id="mi-overview" aria-labelledby="tab-mi-overview">
-                <strong>Design Hypothesis:</strong> Interactive worlds often overwhelm new visitors
-                with lore dumps and cluttered HUDs. Mystery Island strips the UI down to spatial cues
-                and one decision at a time.
+                <strong>What’s Started:</strong> Core entry logic initiated in <code>main.py</code> in
+                November 2026 alongside a planned GitHub workflow for incremental commits.
               </div>
 
-              <div class="ux-panel" role="tabpanel" id="mi-flow" aria-labelledby="tab-mi-flow" hidden>
-                <strong>Spatial Discovery Flow:</strong>
+              <div class="ux-panel" role="tabpanel" id="mi-features" aria-labelledby="tab-mi-features" hidden>
+                <strong>Planned Gameplay Mechanics:</strong>
                 <ul>
-                  <li>SVG vector zones reveal context only when focused or hovered.</li>
-                  <li>Keyboard-navigable nodes ensure full accessibility without pointer precision.</li>
+                  <li>Explore interconnected island locations and inspect clues.</li>
+                  <li>Collect key inventory items such as <strong>rope</strong> and <strong>lantern</strong>.</li>
+                  <li>Manage player energy while solving puzzles leading to win or lose endings.</li>
                 </ul>
               </div>
 
-              <div class="ux-panel" role="tabpanel" id="mi-spec" aria-labelledby="tab-mi-spec" hidden>
-                <strong>Scope Boundaries:</strong>
+              <div class="ux-panel" role="tabpanel" id="mi-state" aria-labelledby="tab-mi-state" hidden>
+                <strong>Honest Status:</strong>
                 <ul>
-                  <li>Currently at brief &amp; wireframe architecture stage prior to full build.</li>
-                  <li>Target payload kept lightweight using inline SVG geometry instead of heavy raster tiles.</li>
+                  <li>Started as a hands-on Python fundamentals build (loops, state, conditionals).</li>
+                  <li>Not yet complete—listed accurately as an in-progress programming project.</li>
                 </ul>
               </div>
             </div>
 
             <div class="case-visual">
-              <svg viewBox="0 0 400 280" width="100%" role="img" aria-label="Topographic vector map concept for Mystery Island">
+              <svg viewBox="0 0 400 280" width="100%" role="img" aria-label="Map and CLI state concept for Mystery Island: The Lost Lighthouse">
                 <rect x="8" y="8" width="384" height="264" rx="14" fill="var(--surface)" stroke="var(--border-strong)"/>
-                <path d="M84 182 C70 112, 134 58, 212 68 C295 78, 326 135, 304 192 C282 238, 132 238, 84 182 Z" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.5"/>
-                <path d="M126 170 C118 128, 162 92, 212 98 C264 104, 282 142, 266 178 C250 208, 152 208, 126 170 Z" fill="none" stroke="var(--accent)" stroke-opacity="0.45" stroke-dasharray="4 4"/>
-                <path d="M138 142 Q196 118 248 158" fill="none" stroke="currentColor" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="3 4"/>
-                <circle cx="138" cy="142" r="7" fill="var(--ink)"/>
-                <circle cx="248" cy="158" r="7" fill="var(--accent)"/>
-                <rect x="24" y="24" width="118" height="22" rx="6" fill="var(--surface-sunken)" stroke="var(--border)"/>
-                <text x="83" y="38" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="currentColor">SECTOR 02 · COVE</text>
-                <rect x="24" y="226" width="166" height="28" rx="8" fill="var(--surface-sunken)" stroke="var(--border)"/>
-                <text x="36" y="244" font-family="ui-monospace, monospace" font-size="9" fill="var(--ink-muted)">NEXT NODE → LIGHTHOUSE</text>
+                <path d="M84 168 C70 106, 134 56, 212 66 C295 76, 326 128, 304 176 C282 216, 132 216, 84 168 Z" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.5"/>
+                <path d="M136 138 Q196 112 248 148" fill="none" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="3 4"/>
+                <circle cx="136" cy="138" r="7" fill="var(--ink)"/>
+                <circle cx="248" cy="148" r="7" fill="var(--accent)"/>
+                <rect x="24" y="22" width="124" height="22" rx="6" fill="var(--surface-sunken)" stroke="var(--border)"/>
+                <text x="86" y="36" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="currentColor">main.py · LIGHTHOUSE</text>
+                <rect x="278" y="22" width="98" height="22" rx="6" fill="var(--surface-sunken)" stroke="var(--border)"/>
+                <text x="327" y="36" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="var(--accent)">ENERGY: 75%</text>
+                <rect x="24" y="222" width="352" height="34" rx="8" fill="var(--surface-sunken)" stroke="var(--border)"/>
+                <text x="38" y="243" font-family="ui-monospace, monospace" font-size="9" fill="var(--ink-muted)">INVENTORY: [ rope, lantern ] · STATUS: STARTED</text>
               </svg>
             </div>
           </article>
         </div>
 
-        <!-- PARKED IDEAS / FILTERABLE LAB -->
+        <!-- PLANNED, PROPOSED & LEARNING ROADMAP -->
         <div class="backlog-box">
           <div class="backlog-top">
             <div>
-              <h3 style="margin:0 0 0.2rem; font-size:1.2rem;">Idea Backlog &amp; Explorations</h3>
+              <h3 style="margin:0 0 0.2rem; font-size:1.2rem;">Designed, Planned &amp; Roadmap Ideas</h3>
               <p style="margin:0; font-size:0.9rem; color:var(--ink-muted);">
-                10 parked UI/UX and engineering concepts kept visible so priorities stay honest.
+                Practical portfolio concepts and learning ideas—explicitly labeled as planned, proposed,
+                or roadmap items rather than completed builds.
               </p>
             </div>
-            <div class="filter-group" role="group" aria-label="Filter backlog items by status">
-              <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All (10)</button>
-              <button class="filter-btn" type="button" data-filter="ux" aria-pressed="false">UX Systems (4)</button>
-              <button class="filter-btn" type="button" data-filter="tool" aria-pressed="false">Tools &amp; CLI (4)</button>
-              <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web Apps (2)</button>
+            <div class="filter-group" role="group" aria-label="Filter planned and roadmap items">
+              <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All (12)</button>
+              <button class="filter-btn" type="button" data-filter="planned" aria-pressed="false">Planned (3)</button>
+              <button class="filter-btn" type="button" data-filter="proposed" aria-pressed="false">Proposed (2)</button>
+              <button class="filter-btn" type="button" data-filter="roadmap" aria-pressed="false">Roadmap Ideas (7)</button>
             </div>
           </div>
 
           <div class="ideas-grid" id="ideas-grid">
-            <article class="idea-item" data-category="ux">
+            <!-- PLANNED (UI/UX PRIORITY TRACK) -->
+            <article class="idea-item" data-category="planned">
               <div>
-                <h4 class="idea-title">01 · Token Contrast Auditor</h4>
-                <p class="idea-desc">Quick WCAG AA/AAA pair checker for light and dark CSS variables.</p>
+                <h4 class="idea-title">RiceHub / RiceMarket</h4>
+                <p class="idea-desc">Online rice-selling platform for my mother’s rice business featuring rice grades, product info, and customer contact.</p>
               </div>
-              <div class="idea-foot"><span>UX Systems</span><span class="badge badge-parked">Not Started</span></div>
+              <div class="idea-foot"><span>★ Priority E-Commerce</span><span class="badge badge-brief">Planned</span></div>
             </article>
-            <article class="idea-item" data-category="web">
+            <article class="idea-item" data-category="planned">
               <div>
-                <h4 class="idea-title">02 · Campus Flow Navigator</h4>
-                <p class="idea-desc">Low-bandwidth student timetable and resource finder with offline cache.</p>
+                <h4 class="idea-title">PayFlow</h4>
+                <p class="idea-desc">Fintech application concept focused on clear payments, wallet state, and low-error financial transactions.</p>
               </div>
-              <div class="idea-foot"><span>Web Apps</span><span class="badge badge-parked">Not Started</span></div>
+              <div class="idea-foot"><span>★ Priority Fintech</span><span class="badge badge-brief">Planned</span></div>
             </article>
-            <article class="idea-item" data-category="tool">
+            <article class="idea-item" data-category="planned">
               <div>
-                <h4 class="idea-title">03 · Lending Ledger UI</h4>
-                <p class="idea-desc">Plain-language repayment tracker removing spreadsheet ambiguity.</p>
+                <h4 class="idea-title">ScoutMate</h4>
+                <p class="idea-desc">Football scouting and player analytics platform structured around readable match metrics and player comparisons.</p>
               </div>
-              <div class="idea-foot"><span>Tools &amp; CLI</span><span class="badge badge-parked">Not Started</span></div>
+              <div class="idea-foot"><span>★ Priority Analytics</span><span class="badge badge-brief">Planned</span></div>
             </article>
-            <article class="idea-item" data-category="ux">
+
+            <!-- PROPOSED -->
+            <article class="idea-item" data-category="proposed">
               <div>
-                <h4 class="idea-title">04 · Empty State Pattern Kit</h4>
-                <p class="idea-desc">Reusable SVG + microcopy templates for zero-data and error states.</p>
+                <h4 class="idea-title">ShopEase</h4>
+                <p class="idea-desc">Mobile e-commerce application concept exploring product discovery, cart clarity, and checkout flow.</p>
               </div>
-              <div class="idea-foot"><span>UX Systems</span><span class="badge badge-parked">Not Started</span></div>
+              <div class="idea-foot"><span>Mobile Commerce</span><span class="badge badge-parked">Proposed</span></div>
             </article>
-            <article class="idea-item" data-category="web">
+            <article class="idea-item" data-category="proposed">
               <div>
-                <h4 class="idea-title">05 · NYSC Companion Checklist</h4>
-                <p class="idea-desc">Step-by-step onboarding timeline reducing first-week paperwork confusion.</p>
+                <h4 class="idea-title">CampusConnect</h4>
+                <p class="idea-desc">Student platform concept for campus-related services, announcements, and peer interactions.</p>
               </div>
-              <div class="idea-foot"><span>Web Apps</span><span class="badge badge-parked">Not Started</span></div>
+              <div class="idea-foot"><span>Student Services</span><span class="badge badge-parked">Proposed</span></div>
             </article>
-            <article class="idea-item" data-category="tool">
+
+            <!-- OTHER LEARNING ROADMAP & AUTOMATION IDEAS -->
+            <article class="idea-item" data-category="roadmap">
               <div>
-                <h4 class="idea-title">06 · Pitchside Match Sheet</h4>
-                <p class="idea-desc">Fast touch-friendly live fixture &amp; substitution logger.</p>
+                <h4 class="idea-title">Donut Order Automation</h4>
+                <p class="idea-desc">Automation idea connecting customer orders, Google Sheets logging, and notifications.</p>
               </div>
-              <div class="idea-foot"><span>Tools &amp; CLI</span><span class="badge badge-parked">Not Started</span></div>
+              <div class="idea-foot"><span>Automation</span><span class="badge badge-parked">Roadmap Idea</span></div>
             </article>
-            <article class="idea-item" data-category="ux">
+            <article class="idea-item" data-category="roadmap">
               <div>
-                <h4 class="idea-title">07 · Micro-Survey Card</h4>
-                <p class="idea-desc">Single-question qualitative feedback drawer with zero layout shift.</p>
+                <h4 class="idea-title">Personal Portfolio Website</h4>
+                <p class="idea-desc">This site—built to document real skills, case studies, and honest progress in one place.</p>
               </div>
-              <div class="idea-foot"><span>UX Systems</span><span class="badge badge-parked">Not Started</span></div>
+              <div class="idea-foot"><span>Portfolio</span><span class="badge badge-progress">Active Here</span></div>
             </article>
-            <article class="idea-item" data-category="tool">
+            <article class="idea-item" data-category="roadmap">
               <div>
-                <h4 class="idea-title">08 · Prompt Rubric Sandbox</h4>
-                <p class="idea-desc">Side-by-side comparison table for evaluating structured AI outputs.</p>
+                <h4 class="idea-title">Football Academy Website</h4>
+                <p class="idea-desc">Concept for presenting training programs, schedules, and player registration clearly.</p>
               </div>
-              <div class="idea-foot"><span>Tools &amp; CLI</span><span class="badge badge-parked">Not Started</span></div>
+              <div class="idea-foot"><span>Web Concept</span><span class="badge badge-parked">Roadmap Idea</span></div>
             </article>
-            <article class="idea-item" data-category="ux">
+            <article class="idea-item" data-category="roadmap">
               <div>
-                <h4 class="idea-title">09 · Form Error Rescue</h4>
-                <p class="idea-desc">Inline validation patterns that explain how to fix inputs without blame.</p>
+                <h4 class="idea-title">To-Do App &amp; Habit Tracker</h4>
+                <p class="idea-desc">Practice concept for daily task state, streaks, and clean mobile interaction.</p>
               </div>
-              <div class="idea-foot"><span>UX Systems</span><span class="badge badge-parked">Not Started</span></div>
+              <div class="idea-foot"><span>Productivity</span><span class="badge badge-parked">Roadmap Idea</span></div>
             </article>
-            <article class="idea-item" data-category="tool">
+            <article class="idea-item" data-category="roadmap">
               <div>
-                <h4 class="idea-title">10 · Local Study Timer</h4>
-                <p class="idea-desc">Minimal keyboard-driven Pomodoro &amp; session note exporter.</p>
+                <h4 class="idea-title">Mini E-Commerce App</h4>
+                <p class="idea-desc">Compact storefront exercise covering catalog filtering and cart state.</p>
               </div>
-              <div class="idea-foot"><span>Tools &amp; CLI</span><span class="badge badge-parked">Not Started</span></div>
+              <div class="idea-foot"><span>Practice Build</span><span class="badge badge-parked">Roadmap Idea</span></div>
+            </article>
+            <article class="idea-item" data-category="roadmap">
+              <div>
+                <h4 class="idea-title">Trading Journal &amp; Match Models</h4>
+                <p class="idea-desc">Analytical logging and football prediction experiments kept as learning explorations.</p>
+              </div>
+              <div class="idea-foot"><span>Data / Analytics</span><span class="badge badge-parked">Roadmap Idea</span></div>
+            </article>
+            <article class="idea-item" data-category="roadmap">
+              <div>
+                <h4 class="idea-title">AI-Generated Movie Platform</h4>
+                <p class="idea-desc">Longer-term creative product vision parked until core UI/UX and engineering builds ship.</p>
+              </div>
+              <div class="idea-foot"><span>Long-Term Vision</span><span class="badge badge-parked">Roadmap Idea</span></div>
             </article>
           </div>
 
           <div class="work-footer-cta">
             <span style="color:var(--ink-secondary); font-size:0.94rem;">
-              Want to inspect the repositories and ongoing experiments?
+              Goal: build evidence of skill through 3–4 complete projects—not just collect names.
             </span>
             <a
               class="btn-secondary"
@@ -1863,29 +1894,29 @@
 
         <div class="roadmap-track">
           <article class="roadmap-card">
-            <span class="badge" style="background:var(--status-live-bg); color:var(--status-live-fg); width:fit-content;">✓ Live Foundation</span>
-            <h3>Portfolio v1 Architecture</h3>
+            <span class="badge badge-progress" style="width:fit-content;">● Priority #1 · Started Today</span>
+            <h3>Finish CampusFlow End-to-End</h3>
             <p>
-              Dual-theme token system (<code>di-theme</code>), responsive navigation drawer, inline SVG case
-              studies, and accessible keyboard interactions with zero external dependencies.
+              Complete user research &amp; personas, user flows, wireframes, dashboard UI, interactive
+              prototype, case study write-up, and GitHub upload before starting another build.
             </p>
           </article>
 
           <article class="roadmap-card">
-            <span class="badge badge-progress" style="width:fit-content;">● Current Sprint</span>
-            <h3>Learn2Earn Inventory Prototype</h3>
+            <span class="badge badge-progress" style="width:fit-content;">● Started · Python &amp; Portfolio</span>
+            <h3>Mystery Island &amp; Portfolio</h3>
             <p>
-              Turning wireframes into an interactive mobile-first web prototype with local
-              persistence, undo safety, and streak clarity.
+              Expand <code>main.py</code> in Mystery Island: The Lost Lighthouse (locations, rope &amp;
+              lantern inventory, energy, puzzles) while shipping this portfolio (<code>di-theme</code>).
             </p>
           </article>
 
           <article class="roadmap-card">
-            <span class="badge badge-brief" style="width:fit-content;">◆ Up Next</span>
-            <h3>Mystery Island &amp; Case Write-Ups</h3>
+            <span class="badge badge-brief" style="width:fit-content;">◆ Next 3 UI/UX Pillars</span>
+            <h3>RiceHub, PayFlow &amp; ScoutMate</h3>
             <p>
-              Publishing interactive click-through flows, annotated usability findings, and picking
-              the next high-impact build from the 10-idea backlog.
+              Once CampusFlow is done, tackle e-commerce (RiceHub / RiceMarket), fintech (PayFlow),
+              and football analytics (ScoutMate) sequentially to build real proof of skill.
             </p>
           </article>
         </div>
